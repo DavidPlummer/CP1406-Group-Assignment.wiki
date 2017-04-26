@@ -1,0 +1,3 @@
+- ideas, featured Musician on home page/ about us page. / upcoming event.  - in concerts , make sure perfoming artists are in bold and own section. (pic or no pic... 
+
+- link to featured artists and musicisand on either rhome page / about us. .. as well as their own page. 
